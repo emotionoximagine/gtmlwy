@@ -1,0 +1,4 @@
+Model,Accuracy,Balanced Accuracy
+Baseline,0.5455,0.5
+Logistic Regression,0.5177,0.5251
+KNN (k=31),0.5008,0.4938
